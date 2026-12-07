@@ -1,0 +1,17 @@
+{
+  "DomesticSubscribe": {
+    "name": "国产影视自动订阅",
+    "description": "回补 2010 年以来的国产电影和电视剧，优先订阅新播出剧集。",
+    "labels": "订阅,国产影视",
+    "version": "1.1.0",
+    "icon": "domesticsubscribe.png",
+    "author": "DomesticSubscribe Contributors",
+    "level": 2,
+    "system_version": ">=3.3.1",
+    "release": true,
+    "history": {
+      "v1.1.0": "补库从 2010 年开始，默认随时间跨年，新播出剧集与存量片库并行检查。",
+      "v1.0.0": "支持豆瓣、猫眼、优酷、爱奇艺、腾讯视频，提供年份筛选、预览及定时订阅。"
+    }
+  }
+}
