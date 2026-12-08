@@ -3,13 +3,14 @@
     "name": "国产影视自动订阅",
     "description": "回补 2010 年以来的国产电影和电视剧，优先订阅新播出剧集。",
     "labels": "订阅,国产影视",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "icon": "domesticsubscribe.png",
     "author": "DomesticSubscribe Contributors",
-    "level": 2,
+    "level": 1,
     "system_version": ">=2.12.0,<3.0.0",
     "release": true,
     "history": {
+      "v2.0.1": "使用一级认证，修复插件市场在一级认证环境下搜不到此插件的问题。",
       "v2.0.0": "新增独立 V2.12 插件，支持五来源订阅、历史补库和新剧追更。"
     },
     "v3": false

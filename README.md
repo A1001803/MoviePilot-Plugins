@@ -10,8 +10,8 @@
 
 | 后端 | 市场索引 | 插件版本 | 使用说明 |
 | --- | --- | --- | --- |
-| V2.12.x | package.v2.json | 2.0.0 | [V2 设置说明](plugins.v2/domesticsubscribe/README.md) |
-| V3.3.1 起的 V3 | package.v3.json | 3.0.0 | [V3 设置说明](plugins.v3/domesticsubscribe/README.md) |
+| V2.12.x | package.v2.json | 2.0.1 | [V2 设置说明](plugins.v2/domesticsubscribe/README.md) |
+| V3.3.1 起的 V3 | package.v3.json | 3.0.1 | [V3 设置说明](plugins.v3/domesticsubscribe/README.md) |
 
 首次保存时保留「预览模式」，勾选「保存后立即执行一次」。在详情页查看来源状态和候选。确认后关闭预览并开启「启用定时订阅」。详情页保留最近新增的订阅记录。
 
