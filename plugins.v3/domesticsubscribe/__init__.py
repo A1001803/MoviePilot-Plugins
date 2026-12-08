@@ -14,12 +14,12 @@ class DomesticSubscribe(_PluginBase):
     plugin_name = "国产影视自动订阅"
     plugin_desc = "回补 2010 年以来的国产电影和电视剧，优先订阅新播出剧集。"
     plugin_icon = "domesticsubscribe.png"
-    plugin_version = "3.0.0"
+    plugin_version = "3.0.1"
     plugin_author = "DomesticSubscribe Contributors"
     author_url = "https://github.com/A1001803/MoviePilot-Plugins"
     plugin_config_prefix = "domesticsubscribe_"
     plugin_order = 30
-    auth_level = 2
+    auth_level = 1
 
     def __init__(self):
         super().__init__()
